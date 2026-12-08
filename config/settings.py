@@ -24,6 +24,7 @@ SECRET_KEY = os.getenv('SECRET_KEY', 'django-insecure-email-receptionist-dev-key
 DEBUG = os.getenv('DEBUG', 'True') == 'True'
 ALLOWED_HOSTS = ['*']
 CSRF_TRUSTED_ORIGINS = [
+    'https://*.trycloudflare.com',
     'https://*.ngrok-free.app',
     'https://*.ngrok-free.dev',
     'https://*.ngrok.io',
